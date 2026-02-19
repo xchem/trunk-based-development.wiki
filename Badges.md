@@ -1,0 +1,1 @@
+If you're [tagging](./Tag-style) your code (and you are expected to), and you have at least one [continuous integration](./Continuous-integration) action, then consider adding badges to the top of your repository README file to advertise the fact that you're following recognised practices.
