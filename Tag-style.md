@@ -3,7 +3,7 @@ Tags (applied to the trunk) should follow one of two styles.
 - **Semantic**
 - **Calendar**
 
-## Semantic tags
+## Semantic (2.0.0) tags
 These tags consist of three numbers referred to as **MAJOR**, **MINOR**, and **PATCH**. The style also describes pre-release version styles and is well documented at [semver.org].
 
 **Examples**
