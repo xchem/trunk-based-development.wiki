@@ -27,7 +27,7 @@ These tags (typically) consist of a year, month, and a revision or patch number 
 **Why would you use this style?**
 
 1. When every change could be a breaking change
-2. When your software is an _application_, as opposed to a utility or tool (used by other software tools or applications) 
+2. When your software is an _application_, as opposed to a utility or tool, i.e. something that is not typically used by other software tools or applications e.g. and end-user application. Operating systems and applications (like Microsoft Word) use this style
 
 ---
 
