@@ -5,7 +5,7 @@ Guidance for repositories that follow trunk-based development paradigms, where s
 For detailed guidance on various topics refer to the wiki sidebar.
 
 ## Fundamental rules
-1. The trunk (main) branch is the only branch expected to live for significant periods of time
+1. The trunk (main) branch is the only repository branch expected to exist for significant periods of time
 2. No commit pushed to the repository trunk should jeopardise the ability to "go live"
 
 ## Illustration
