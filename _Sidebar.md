@@ -7,7 +7,7 @@ Guidance
 Suggestions
 - [Commit messages](./Commit-messages-%28semantic-versioning%29)
 - [Pre-commit hooks](./Pre%E2%80%90commit-hooks)
-- cz bump
+- [Maintain a CHANGELOG](./Maintain-a-changelog)
 
 Inspiration
 - [Thoughts on testing](./Thoughts-on-testing)
