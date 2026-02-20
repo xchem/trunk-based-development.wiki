@@ -1,10 +1,15 @@
-All code repositories should contain some degree of continuous building and, ideally, testing - otherwise known as **Continuous Integration (CI)**. In GitHub this is achieved by producing YAML-based descriptions of _jobs_ that need to be executed when code changes and where actions that have been run can be viewed using the repository **Actions** tab.
+**Continuous Integration (CI)** is typically understood by many to mean a daemon process that is watching the source-control repository for changes and verifying that they are correct. Essentially every change to a repository that uses CI should result in the execution of a series of tests (authored by the developers) to ensure the code is always behaving according to its design.
 
-Even this (essentially empty) repository has a CI job that runs, mainly as an example that can be used by others. Take a look at our [lint.yaml] as an example, which has one CI **"job"** with two **"steps"** that illustrate **"checking out"**, and **"linting"** the repository code.
+All code repositories should contain some degree of CI and you will need tests to re-assure you that the trunk is not _"broken"_. Remember that trunk-based development requires that the main branch should always have the ability to "go live".
 
-GitHub has some excellent [documentation] that can help you produce some powerful build and test jobs.
+Your main challenge is recognising that CI is not free. It requires significant effort to develop, and maintain. But, if you do manage to create a rich set of tests that can be run automatically they will help you detect any new defects quickly.
 
-Your main challenge is to recognise that you not only need to allocate time to develop features, but also test them (continuously).
+## GitHub CI
+In GitHub CI is achieved by producing YAML-based descriptions of _jobs_. These are executed, typically when code changes (via a **Push**).
+
+Even this (essentially empty) repository has a CI process, mainly as an example that can be used by others. Take a look at our [lint.yaml], which has one CI **"job"** that has two **"steps"** that **"check-out the code"**, and **"lint"** it.
+
+GitHub has some excellent [documentation] that can help you produce some powerful CI jobs.
 
 ---
 
