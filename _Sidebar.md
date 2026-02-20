@@ -3,6 +3,7 @@ Guidance
 - [Continuous integration](./Continuous-integration)
 - [Badges](./Badges)
 - [Timestamps](./Timestamps)
+- Creating releases
 
 Suggestions
 - [Commit messages](./Commit-messages-%28semantic-versioning%29)
