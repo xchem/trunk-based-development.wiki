@@ -10,3 +10,13 @@ Click on the **Create a new release** link to be taken to the **New Release** pa
 Give your release a title (e.g. **"February bug fix"**) and then provide a more detailed set of **Release notes**.
 
 If the release should be interpreted as a pre-release (sadly GitHub cannot determine this from the tag you provide) click the **Set as a pre-release** checkbox before hitting the **Publish release** button.
+
+### Release action
+If you want to run a CI workflow when you make a release you can add the following to your GitHub workflow file: -
+
+```yaml
+on:
+  release:
+    types:
+    - published
+```
