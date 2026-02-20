@@ -6,3 +6,6 @@ Guidance
 
 Suggestions
 - [Commit messages](./Commit-messages-%28semantic-versioning%29)
+
+Inspiration
+- Testing
