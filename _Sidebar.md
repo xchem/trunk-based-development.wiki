@@ -6,6 +6,7 @@ Guidance
 
 Suggestions
 - [Commit messages](./Commit-messages-%28semantic-versioning%29)
+- Pre-commit hooks
 
 Inspiration
 - [Thoughts on testing](./Thoughts-on-testing)
