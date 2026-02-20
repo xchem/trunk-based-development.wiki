@@ -2,6 +2,8 @@ The **xchem** trunk-based development wiki.
 
 Guidance for repositories that follow trunk-based development paradigms, where small, frequent updates are merged into a single "trunk" or main branch, avoiding long-lived feature branches.
 
+For detailed guidance on various topics refer to the sidebar.
+
 ## Fundamental rules
 1. The trunk (main) branch is the only branch expected to live for significant periods of time
 2. No commit pushed to the repository trunk should jeopardise the ability to "go live"
