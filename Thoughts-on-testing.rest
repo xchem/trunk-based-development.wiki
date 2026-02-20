@@ -1,0 +1,18 @@
+Some humorous, inspirational thoughts I've collected over the years to appreciate the value of the time spent writing and maintaining tests.
+
+----
+
+Always test your code, even if that means your schedule will slip.
+  *~Steve Maguire​*
+
+Code without tests is broken by definition​.
+  *~Twisted Matrix Labs​*
+
+The first step in fixing a broken program is getting it to fail repeatably (on the simplest example possible).
+  *~Tom Duff*
+
+It takes three times the effort to find and fix bugs in system test than when done by the developer. It takes ten times the effort to find and fix ​bugs in the field than when done in system test.
+  *~Larry Bernstein - Bell Communications Research​*
+
+When you catch bugs early, you also get fewer compound bugs. Compound bugs are two separate bugs that interact: you trip going downstairs, and when you reach for the handrail it comes off in your hand.
+  *~Paul Graham, "The Other Road Ahead," 2001​*
