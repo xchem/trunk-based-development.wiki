@@ -2,19 +2,29 @@ Logging information, text typically sent to a log file as opposed the text given
 
 An event occurs at 10:30AM in Madrid, Spain. What timestamp do you expect to find on an event at the same time in Boston, Massachusetts?
 
-All tools that are used to debug events should include a timezone-aware timestamp when logging all events.[
-## The python logging framework
-Python's [logging facility] is extremely powerful and flexible and provides *formatters* that are used to format logged text by allowing you to add numerous contextual items.
+All tools that are used to debug events should include a timezone-aware timestamp when logging all events.
 
-For reference, the stack logging formatter has the following definition, where %z is the timezone: -
+## Timezones in python logging
+Python's [logging facility] is extremely powerful and flexible and provides [formatters] that are used to format logged text by allowing you to add numerous contextual items.
 
+As an example, the Fragalysis Stack's backend django logging formatter has the following definition, which adds the `%z` timezone property to the line's date format field: -
+
+```python
 "formatters": {
   "simple": {
     "format": "%(asctime)s %(name)s.%(funcName)s():%(lineno)s %(levelname)s # %(message)s",
     "datefmt": "%Y-%m-%dT%H:%M:%S%z",
   }
 },
+```
+
+This results in log-lines like this, with the timezone (**UTC** in this case) rendered as `+0000`: -
+
+```
+2026-02-13T17:49:38+0000 viewer.views.create():2998 INFO # Hello, world!
+```
 
 ---
 
+[formatters]: https://docs.python.org/3/library/logging.html#formatter-objects
 [logging facility]: https://docs.python.org/3/library/logging.html
