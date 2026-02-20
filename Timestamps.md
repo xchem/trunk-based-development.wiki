@@ -24,7 +24,10 @@ This results in log-lines like this, with the timezone (**UTC** in this case) re
 2026-02-13T17:49:38+0000 viewer.views.create():2998 INFO # Hello, world!
 ```
 
+Python's [Logging HOWTO] article provides all the information you need to start using the framework.
+
 ---
 
 [formatters]: https://docs.python.org/3/library/logging.html#formatter-objects
 [logging facility]: https://docs.python.org/3/library/logging.html
+[logging howto]: https://docs.python.org/3/howto/logging.html
