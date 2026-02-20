@@ -1,7 +1,7 @@
 Guidance
 - [Creating releases](./Creating-releases)
   - [Tag style](./Tag-style)
-- Feature flags
+- [Flags and abstraction](./Flags-and-abstraction)
 - [Continuous integration](./Continuous-integration)
 - [Badges](./Badges)
 - [Timestamps](./Timestamps)
