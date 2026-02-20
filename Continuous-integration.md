@@ -9,4 +9,4 @@ Your main challenge is to recognise that you not only need to allocate time to d
 ---
 
 [documentation]: https://docs.github.com/en/actions
-[lint.yaml]: https://raw.githubusercontent.com/xchem/trunk-based-development/refs/heads/main/.github/workflows/lint.yaml
+[lint.yaml]: https://github.com/xchem/trunk-based-development/blob/main/.github/workflows/lint.yaml
