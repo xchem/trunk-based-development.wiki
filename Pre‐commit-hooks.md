@@ -3,8 +3,6 @@ To help prevent faults being submitted to revision control Git provides a large 
 ## Pre-commit
 Tools exist that help simplify the process. [Pre-commit], for example, is a framework for managing and maintaining multi-language pre-commit hooks. It's [Quick Start] guide is the perfect place to start your repository's pre-commit logic.
 
-You can find a simple configuration file in this repository.
-
 ---
 
 [hooks]: https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks
