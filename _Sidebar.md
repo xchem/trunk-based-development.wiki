@@ -11,7 +11,7 @@ Suggestions
 - [Maintain a CHANGELOG](./Maintain-a-changelog)
 
 Inspiration
-- Google uses trunk-based development
+- [Google uses the trunk paradigm](./Google-uses-the-trunk-paradigm)
 - [Thoughts on testing](./Thoughts-on-testing)
 
 Cheat-sheets
