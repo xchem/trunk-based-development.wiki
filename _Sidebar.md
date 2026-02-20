@@ -13,4 +13,4 @@ Inspiration
 - [Thoughts on testing](./Thoughts-on-testing)
 
 Cheat-sheets
-- Handy git commands
+- [Git commands](./Git-commands)
