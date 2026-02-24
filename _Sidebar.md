@@ -6,7 +6,7 @@ Guidance
 
 Advanced topics
 - [Continuous integration](./Continuous-integration)
-- Behaviour testing
+- [Behaviour testing](./Behaviour-testing)
 - [Timestamps](./Timestamps)
 - [Flags and abstraction](./Flags-and-abstraction)
 - [Pre-commit hooks](./Pre%E2%80%90commit-hooks)
