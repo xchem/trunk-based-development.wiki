@@ -3,6 +3,6 @@ I get it, not many developers regard testing as something glamorous or rewarding
 > **Quality is free, but only to those who are willing to pay heavily for it.** *~T. DeMarco and T. Lister*
 
 1. Write some tests
-2. Add them to a CI process so they run every time anything is changed
+2. Add them to your [continuous integration](./Continuous-integration) process so they run every time anything is changed
 
 Finally, for some inspirational thoughts on testing, take a look at our [thoughts on testing](./Thoughts-on-testing) page.
