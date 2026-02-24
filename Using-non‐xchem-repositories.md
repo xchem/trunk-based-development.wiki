@@ -10,3 +10,12 @@ Continuing to rely on code written by *some-one else* comes with considerable ri
 Nevertheless there is a simple mechanism we can use to manage external (non-xchem) repositories - *forking*. Forking a repository is essentially creating a new repository that is a copy of another.
 
 All public git repositories can be forked.
+
+## A working relationship
+Creating a restrictive process can stifle creativity. But there's no point in being creative if you cannot rely on running the experiment you ran today tomorrow. By all means use whatever code you feel comfortable with to obtain your first results. If you need constant updates from the developer then relying on a **branch** rather than a **tag** will be sufficient. But, if you want reproducibility you must take control of the code. We do that by: -
+
+1. [Forking] the repository into `xchem`, copying all branches, not just the default.
+
+---
+
+[forking]: https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo#forking-a-repository
