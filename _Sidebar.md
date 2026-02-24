@@ -1,4 +1,5 @@
 Guidance
+- [Using non-xchem repositories](./Using-non%E2%80%90xchem-repositories)
 - [Creating releases](./Creating-releases)
   - [Tag style](./Tag-style)
 - [Flags and abstraction](./Flags-and-abstraction)
