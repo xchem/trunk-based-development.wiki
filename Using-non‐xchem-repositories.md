@@ -16,8 +16,9 @@ Creating a restrictive process can stifle creativity. But there's no point in be
 
 1. [Forking] the external repository into `xchem`, copying all branches, not just the default.
 2. Switch to using the forked repository, which we tag if one is already available.
-3. If we need to use changes in the original (*upstream*) repository we ask the author to tag that change and then re-synchronise their repository with our fork.
+3. If we need to use changes in the original (*upstream*) repository we ask the author to tag that change and then [synchronise] our fork with theirs.
 
 ---
 
 [forking]: https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo#forking-a-repository
+[synchronise]: https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork
