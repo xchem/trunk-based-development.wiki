@@ -3,14 +3,16 @@ Guidance
 - [Creating releases](./Creating-releases)
   - [Tag style](./Tag-style)
 
-Suggestions
-- [Flags and abstraction](./Flags-and-abstraction)
+Advanced topics
 - [Continuous integration](./Continuous-integration)
-- [Badges](./Badges)
 - [Timestamps](./Timestamps)
-- [Commit messages](./Commit-messages-%28semantic-versioning%29)
+- [Flags and abstraction](./Flags-and-abstraction)
 - [Pre-commit hooks](./Pre%E2%80%90commit-hooks)
 - [Maintain a CHANGELOG](./Maintain-a-changelog)
+
+Other ideas
+- [Commit messages](./Commit-messages-%28semantic-versioning%29)
+- [Badges](./Badges)
 
 Inspiration
 - [Google uses the trunk paradigm](./Google-uses-the-trunk-paradigm)
