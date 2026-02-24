@@ -7,9 +7,9 @@ If we use code in an external repository we need protect ourselves from changes 
 
 See: -
 
-1. [Blah]
+1. Our wiki page: [Using non-xchem repositories](./Using-non%E2%80%90xchem-repositories)
 
-## New trunk-based repositories
+## Creating new trunk-based repositories
 For our own code, where an alternative paradigm isn't compelling, we should follow a trunk-based development process, which essentially means that we have one "main" branch and make all releases from that branch: -
 
 1. The trunk (main) branch is the only repository branch expected to exist for significant periods of time
