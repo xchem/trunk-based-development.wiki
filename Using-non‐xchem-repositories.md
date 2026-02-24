@@ -12,9 +12,11 @@ Nevertheless there is a simple mechanism we can use to manage external (non-xche
 All public git repositories can be forked.
 
 ## A working relationship
-Creating a restrictive process can stifle creativity. But there's no point in being creative if you cannot rely on running the experiment you ran today tomorrow. By all means use whatever code you feel comfortable with to obtain your first results. If you need constant updates from the developer then relying on a **branch** rather than a **tag** will be sufficient. But, if you want reproducibility you must take control of the code. We do that by: -
+Creating a restrictive process can stifle creativity. But there's no point in being creative if you cannot rely on running the experiment you ran today tomorrow. By all means use whatever code you feel comfortable with to obtain your first results. If you need constant updates from the developer then relying on a **branch** rather than a **tag** will be sufficient. But, if you want reproducibility you must take control of the code. We do that via a simple : -
 
-1. [Forking] the repository into `xchem`, copying all branches, not just the default.
+1. [Forking] the external repository into `xchem`, copying all branches, not just the default.
+2. Switch to using the forked repository, which we tag if one is already available.
+3. If we need to use changes in the original (*upstream*) repository we ask the author to tag that change and then re-synchronise their repository with our fork.
 
 ---
 
