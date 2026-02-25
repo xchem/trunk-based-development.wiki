@@ -5,9 +5,9 @@ There is also an extremely useful, and comprehensive, official git `cheat-sheet`
 ----
 
 Seeing the commit log
-  | You can inspect commit messages and their commit checksums: -
+  | You can inspect commit messages on a branch (e.g. ``main``) and their commit checksums: -
   |
-  | ``git log --pretty=oneline``
+  | ``git log main --pretty=oneline``
 
 Display tags
   | Here we list tags that start "2026.": -
