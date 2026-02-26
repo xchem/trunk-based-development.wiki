@@ -3,6 +3,7 @@ Guidance
 - [Creating releases](./Creating-releases)
   - [Tag style](./Tag-style)
 - [Declaring dependencies](./Declaring-dependencies)
+- Merging to trunk
 - [Write tests](./Write-tests)
 
 Advanced topics
