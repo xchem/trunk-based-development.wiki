@@ -5,9 +5,9 @@ Guidance
 - [Declaring dependencies](./Declaring-dependencies)
 - [Merging to trunk](./Merging-to-trunk)
 - [Write tests](./Write-tests)
+- [Continuous integration](./Continuous-integration)
 
 Advanced topics
-- [Continuous integration](./Continuous-integration)
 - [Behaviour testing](./Behaviour-testing)
 - [Timestamps](./Timestamps)
 - [Flags and abstraction](./Flags-and-abstraction)
