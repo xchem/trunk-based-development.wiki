@@ -2,6 +2,7 @@ Guidance
 - [Using non-xchem repositories](./Using-non%E2%80%90xchem-repositories)
 - [Creating releases](./Creating-releases)
   - [Tag style](./Tag-style)
+- Declaring dependencies
 - [Write tests](./Write-tests)
 
 Advanced topics
