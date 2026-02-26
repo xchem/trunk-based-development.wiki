@@ -14,7 +14,7 @@ For our own code, where an alternative paradigm isn't compelling, we should foll
 
 1. The trunk (main) branch is the only repository branch expected to exist for significant periods of time
 2. No commit pushed to the repository trunk should jeopardise the ability to "go live"
-3. Developers either work directly on the trunk or on short-lived branches originating from the trunk (see the diagram below)
+3. Developers work on short-lived branches originating from the trunk (see the diagram below)
 4. Releases are made from the trunk and are tagged
 
 Illustration
