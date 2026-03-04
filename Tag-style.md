@@ -17,6 +17,8 @@ These tags consist of three numbers referred to as **MAJOR**, **MINOR**, and **P
 2. When your software produces distinct features that, importantly, support backwards compatibility with each new release but, where this cannot be guaranteed such _breaking changes_ can be signalled by incrementing the MAJOR value
 3. If do not know which style to use
 
+> We **SHOULD** use semver2 unless there’s a compelling reason not to. Additionally, the package owner **MUST** focus on trying not to get stuck in a paralysis of never getting to version `1` of the package. Use `0.x` if you want, but the package owner must maintain focus on declaring version `1.0.0`  at some point. When we do this we can use **MAJOR** and **MINOR** versions properly - to declare a potential break in backwards-compatibility (**MAJOR**) or a new feature (**MINOR**). Continuing to use a **MAJOR** version of `0` promotes sloppy thinking, a carelessness, about the impact on others of changes to your code.
+
 ## Calendar tags
 These tags (typically) consist of a year, month, and a revision or patch number to distinguish different software releases in the same month, and we recommend an ISO 8601 style for the year and month.
 
