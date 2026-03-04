@@ -1,22 +1,32 @@
-> If you're feeling particularly diligent and adventurous consider using an automated tool to create a software release.
-
 ## GitHub
-On your repository home-page you'll find **Releases** in the right-hand side-panel: -
+On your GitHub repository home-page you'll find **Releases** in the right-hand side-panel: -
 
 <img width="324" height="147" alt="Screenshot 2026-02-20 at 14 36 00" src="https://github.com/user-attachments/assets/64e4f25b-0d0a-403f-bf23-2e4aaa2976d0" />
 
-Click on the **Create a new release** link to be taken to the **New Release** page. From here you simply have to provide a suitable tag and the target **branch** the tag should be applied to. Ideally your repository's *default branch* is the designated **trunk**, so this will be set automatically. But you can also select a recent commit if you want to apply the tag to an early code revision.
+Click on the **Create a new release** link to be taken to the **New Release** page.
 
-Give your release a title (e.g. **"February bug fix"**) and then provide a more detailed set of **Release notes**.
+From here: -
 
-If the release should be interpreted as a pre-release (sadly GitHub cannot determine this from the tag you provide) click the **Set as a pre-release** checkbox before hitting the **Publish release** button.
+1. Provide a suitable **Tag** and the **Target** (branch) the tag should be applied to. Ideally your repository's *default branch* is the designated **trunk**, or **main**, so this will be set automatically. But you can also select a recent commit if you want to apply the tag to an early code revision. For official releases we always tag the trunk.
+2. Give your release a **Release title** (e.g. `"February bug fix"`)
+3. Provide further (more detailed notes) in the **Release notes** section
+4. If the release is a pre-release (sadly GitHub cannot determine this from the tag you provide) click the **Set as a pre-release** checkbox.
+5. Finally, hit the **Publish release** button.
 
 ### Release action
-If you want to run a CI workflow when you make a release you can add the following to your GitHub workflow file: -
+Repositories that automatically build and release code (based on you creating a release) will
+employ a **Release** action in the repository's `.github/workflows` directory. For Python packages
+this action will typically build the package and then automatically upload it to PyPI.
+The action file will usually be called `release.yaml`: -
 
 ```yaml
+---
+name: Release
+
 on:
   release:
     types:
     - published
+
+[...]
 ```
