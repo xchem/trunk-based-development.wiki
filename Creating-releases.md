@@ -14,6 +14,8 @@ From here: -
 5. Finally, hit the **Publish release** button.
 
 ### Release action
+No all repositories will have a _release action_, those that are end-user applications or utilities that do not benefit from _packaging_ might not.
+
 Repositories that automatically build and release code (based on you creating a release) will
 employ a **Release** action in the repository's `.github/workflows` directory. For Python packages
 this action will typically build the package and then automatically upload it to PyPI.
