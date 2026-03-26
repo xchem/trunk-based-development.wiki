@@ -1,6 +1,6 @@
 Guidance
 - [Using non-xchem repositories](./Using-non%E2%80%90xchem-repositories)
-- [Approved build tool](./The-Build-Tool)
+- [Approved build tool (uv)](./The-Build-Tool)
 - [Creating releases](./Creating-releases)
   - [Tag style](./Tag-style)
 - [Declaring dependencies](./Declaring-dependencies)
