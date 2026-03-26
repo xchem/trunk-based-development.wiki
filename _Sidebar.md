@@ -2,6 +2,7 @@ Policies
 - [Using non-xchem repositories](./Using-non%E2%80%90xchem-repositories)
 - [Approved build tool (uv)](./The-Build-Tool)
 - [Embrace pyproject.toml](./embrace-pyproject.toml)
+- [Use pre-commit](./Use-pre%E2%80%90commit)
 - [Creating releases](./Creating-releases)
   - [Tag style](./Tag-style)
 - [Declaring dependencies](./Declaring-dependencies)
